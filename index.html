@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مكافحة الفساد</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 30px;
+      color: #333;
+    }
+
+    .nav-buttons {
+      margin: 20px 0;
+    }
+
+    .nav-buttons button {
+      margin: 5px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .nav-buttons button:hover {
+      background-color: #0056b3;
+    }
+
+    .section {
+      display: none;
+      max-width: 600px;
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    ul {
+      text-align: right;
+      padding-right: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>مكافحة الفساد</h1>
+
+  <section id="definitions" class="section active">
+    <h2>تعريفات</h2>
+    <ul>
+      <li><strong>الفساد:</strong> إساءة استخدام السلطة لتحقيق مكاسب شخصية غير مشروعة.</li>
+      <li><strong>الضمير:</strong> البوصلة الأخلاقية الداخلية التي توجه الإنسان نحو الصواب وتمنعه من ارتكاب الخطأ.</li>
+      <li><strong>السلطة:</strong> القدرة القانونية أو الفعلية لاتخاذ قرارات تؤثر على الآخرين.</li>
+    </ul>
+  </section>
+
+  <div class="nav-buttons">
+    <button onclick="showSection('global')">مكافحة الفساد عالميًا</button>
+    <button onclick="showSection('causes')">أسباب الفساد</button>
+    <button onclick="showSection('types')">أنواع الفساد</button>
+  </div>
+
+  <section id="global" class="section">
+    <h2>مكافحة الفساد عالميًا</h2>
+    <ul>
+      <li>تعزيز الشفافية في المؤسسات الحكومية والخاصة</li>
+      <li>تطبيق قوانين صارمة ضد الرشوة والاختلاس</li>
+      <li>دعم الصحافة المستقلة لكشف الفساد</li>
+      <li>استخدام التكنولوجيا لتقليل التعاملات اليدوية</li>
+      <li>إنشاء هيئات رقابية مستقلة وفعالة</li>
+      <li>التعاون الدولي لتبادل المعلومات وتتبع الأموال المشبوهة</li>
+      <li>تثقيف المواطنين حول حقوقهم وآليات الإبلاغ</li>
+      <li>حماية المبلغين عن الفساد قانونيًا ونفسيًا</li>
+    </ul>
+  </section>
+
+  <section id="causes" class="section">
+    <h2>أسباب الفساد</h2>
+    <ul>
+      <li>ضعف الرقابة والمساءلة داخل المؤسسات</li>
+      <li>غياب الإرادة السياسية الحقيقية لمحاربة الفساد</li>
+      <li>الطمع الشخصي والرغبة في تحقيق مكاسب غير مشروعة</li>
+      <li>الفقر والبطالة التي تدفع البعض لقبول الرشاوى</li>
+      <li>ثقافة مجتمعية تتسامح مع الفساد أو تراه "ضرورة"</li>
+      <li>السلطة المطلقة دون توازن أو فصل بين السلطات</li>
+      <li>ضعف التعليم والتوعية بالقيم الأخلاقية</li>
+    </ul>
+  </section>
+
+  <section id="types" class="section">
+    <h2>أنواع الفساد</h2>
+    <ul>
+      <li><strong>الفساد الإداري:</strong> المحسوبية، تعطيل المعاملات، التوظيف غير العادل</li>
+      <li><strong>الفساد المالي:</strong> اختلاس الأموال، التهرب الضريبي، العقود الوهمية</li>
+      <li><strong>الفساد السياسي:</strong> شراء الأصوات، تزوير الانتخابات، سن قوانين تخدم مصالح خاصة</li>
+      <li><strong>الفساد القضائي:</strong> إصدار أحكام غير عادلة مقابل منافع شخصية</li>
+      <li><strong>الفساد البيئي:</strong> تجاهل القوانين البيئية مقابل أرباح اقتصادية</li>
+      <li><strong>الفساد التعليمي:</strong> الغش، بيع الشهادات، التلاعب في نتائج الامتحانات</li>
+    </ul>
+  </section>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
